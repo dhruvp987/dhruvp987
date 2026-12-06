@@ -26,6 +26,9 @@ I helped build a website that can suggest ways to improve a room’s safety agai
 I want to build exciting things! Whatever the coolest, life-changing technologies are, I will be there!
 
 [![My Skills](https://skillicons.dev/icons?i=py,js,ts,html,css,go,cs,java,c,cpp,rust,r,ocaml,bash,github,gitlab,fastapi,spring,react,svelte,tailwind,mysql,sqlite,redis,sklearn,pytorch,kafka,ansible,linux,kubernetes,docker,aws,azure,maven,cmake,godot,blender,matlab,neovim,emacs,apple,debian,arch,redhat,windows)](https://skillicons.dev)
+
+<img src="./rainbow-ascii.svg" alt="Rainbow ASCII" />
+
 <!--
 **dhruvp987/dhruvp987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
